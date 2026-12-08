@@ -1,0 +1,92 @@
+{
+  "retention": {
+    "safra_critica_clientes": 2375,
+    "safra_critica_ret_m1_pct": 61.9,
+    "safra_critica_ret_m3_pct": 43.5,
+    "baseline_ret_m1_pct": 78.6,
+    "baseline_ret_m3_pct": 61.9,
+    "baseline_margem_6m_brl": 287.16,
+    "safra_critica_margem_6m_brl": 209.11,
+    "vazamento_unitario_6m_brl": 78.05,
+    "vazamento_historico_safra_critica_brl": 185368.75,
+    "margem_6m_onboarding_sim_brl": 310.81,
+    "margem_6m_onboarding_nao_brl": 138.46,
+    "uplift_controlado_causal_6m_brl": 139.27,
+    "cenario_conservador": {
+      "clientes_ativados_semestre": 466,
+      "receita_margem_recuperada_brl": 64899.38,
+      "custo_acao_brl": 8388.0,
+      "impacto_liquido_semestral_brl": 56511.38,
+      "roi_acao_pct": 673.7
+    },
+    "cenario_otimista": {
+      "clientes_ativados_semestre": 733,
+      "receita_margem_recuperada_brl": 102084.22,
+      "custo_acao_brl": 13194.0,
+      "impacto_liquido_semestral_brl": 88890.22,
+      "roi_acao_pct": 673.7
+    }
+  },
+  "credit": {
+    "n_contracts": 11538,
+    "roc_auc_test": 0.8438,
+    "gini_test": 0.6876,
+    "ks_test": 0.5392,
+    "brier_score_test": 0.0735,
+    "scenarios": [
+      {
+        "cenario": "1. Política Atual (Baseline)",
+        "contratos_aprovados": 11538,
+        "taxa_aprovacao_pct": 100.0,
+        "clientes_lucrativos_preservados_pct": 100.0,
+        "volume_originado_brl": 39177420.0,
+        "inadimplencia_90d_pct": 10.45,
+        "perda_lgd_brl": 1441411.04,
+        "lucro_liquido_carteira_brl": 3931811.34
+      },
+      {
+        "cenario": "2. Corte Linear (Score >= 650)",
+        "contratos_aprovados": 6844,
+        "taxa_aprovacao_pct": 59.3,
+        "clientes_lucrativos_preservados_pct": 63.7,
+        "volume_originado_brl": 30035736.71,
+        "inadimplencia_90d_pct": 3.78,
+        "perda_lgd_brl": 541095.79,
+        "lucro_liquido_carteira_brl": 3525617.56
+      },
+      {
+        "cenario": "3. Política Segmentada (Regras)",
+        "contratos_aprovados": 9612,
+        "taxa_aprovacao_pct": 83.3,
+        "clientes_lucrativos_preservados_pct": 87.6,
+        "volume_originado_brl": 36125024.49,
+        "inadimplencia_90d_pct": 5.85,
+        "perda_lgd_brl": 890905.54,
+        "lucro_liquido_carteira_brl": 4048198.46
+      },
+      {
+        "cenario": "4. Política Otimizada por Modelo PD (EV > R$ 15)",
+        "contratos_aprovados": 9461,
+        "taxa_aprovacao_pct": 82.0,
+        "clientes_lucrativos_preservados_pct": 86.8,
+        "volume_originado_brl": 36760139.68,
+        "inadimplencia_90d_pct": 5.19,
+        "perda_lgd_brl": 917933.33,
+        "lucro_liquido_carteira_brl": 4152098.32
+      }
+    ]
+  },
+  "marketing": {
+    "orcamento_total_18m_brl": 3602326.09,
+    "verba_realocada_brl": 582010.89,
+    "clientes_atuais": 18003,
+    "clientes_propostos": 18845,
+    "cac_blended_atual_brl": 200.1,
+    "cac_blended_proposto_brl": 191.16,
+    "lucro_liquido_mkt_atual_brl": 7285840.11,
+    "lucro_liquido_mkt_proposto_brl": 9380257.92,
+    "ganho_liquido_incremental_brl": 2094417.81,
+    "roi_blended_atual_pct": 202.3,
+    "roi_blended_proposto_pct": 260.4
+  }
+}
